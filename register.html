@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MovieHub - Register</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #0f0f13;
+        color: white;
+      }
+
+      .container {
+        width: 420px;
+        background: #1a1a24;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 0 25px rgba(255, 56, 56, 0.2);
+      }
+
+      .logo {
+        text-align: center;
+        margin-bottom: 25px;
+        font-size: 32px;
+        font-weight: 700;
+      }
+
+      .highlight {
+        color: #ff3838;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 25px;
+      }
+
+      .input-group {
+        margin-bottom: 15px;
+      }
+
+      .input-group input {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background: #2a2a35;
+        color: white;
+        outline: none;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background: #ff3838;
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+
+      .btn:hover {
+        background: #e02424;
+      }
+
+      .google-btn {
+        background: #4285f4;
+      }
+
+      .google-btn:hover {
+        opacity: 0.9;
+      }
+
+      .bottom-text {
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .bottom-text a {
+        color: #ff3838;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .error {
+        color: #ff6b6b;
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .success {
+        color: #4cd137;
+        text-align: center;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="logo">Movie<span class="highlight">Hub</span></div>
+
+      <h2>Create Account</h2>
+
+      <div class="input-group">
+        <input type="text" id="name" placeholder="Full Name" />
+      </div>
+
+      <div class="input-group">
+        <input type="email" id="email" placeholder="Email Address" />
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="password" placeholder="Password" />
+      </div>
+
+      <div class="input-group">
+        <input
+          type="password"
+          id="confirmPassword"
+          placeholder="Confirm Password"
+        />
+      </div>
+
+      <button class="btn" id="registerBtn">Register</button>
+
+      <button class="btn google-btn" id="googleBtn">
+        <i class="fab fa-google"></i>
+        Continue with Google
+      </button>
+
+      <p id="errorMsg" class="error"></p>
+
+      <div class="bottom-text">
+        Already have an account?
+        <a href="login.html"> Login </a>
+      </div>
+    </div>
+
+    <script type="module" src="auth.js"></script>
+  </body>
+</html>
