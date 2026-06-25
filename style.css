@@ -1298,3 +1298,8 @@ footer::before {
     height: 36px;
   }
 }
+/* Fix mobile hamburger click latency/unresponsiveness */
+.nav-toggle i,
+#nav-toggle i {
+  pointer-events: none;
+}
